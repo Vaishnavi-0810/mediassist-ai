@@ -1,0 +1,1 @@
+treamlit run app.py
